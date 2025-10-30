@@ -1,0 +1,77 @@
+/* public/css/style.css */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f0f0f;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.nav-custom {
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid #333;
+}
+
+.nav-custom .nav-link {
+    color: #fff;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.nav-custom .nav-link:hover {
+    color: #007bff;
+}
+
+.card-custom {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: transform 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+}
+
+.tech-badge {
+    background: #007bff;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    display: inline-block;
+    margin: 2px;
+}
+
+.min-vh-80 {
+    min-height: 80vh;
+}
+
+/*Tampilan untuk Mobile / Hp*/
+/* public/css/style.css */
+.navbar-toggler {
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Improve mobile responsiveness */
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+        padding: 10px 0;
+    }
+
+    .navbar-nav .nav-link {
+        margin: 5px 0;
+        padding: 10px !important;
+    }
+
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+}
